@@ -1,0 +1,232 @@
+:root {
+    --red: #c62828;
+    --red-dark: #9f1d1d;
+    --ink: #252525;
+    --muted: #686868;
+    --pale: #fff4f3;
+    --white: #fff;
+    --line: #e8e1e1;
+}
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--ink);
+    line-height: 1.6;
+}
+
+/* Form Page Background */
+.form-page {
+    background: #fff8f7;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header */
+.site-header {
+    min-height: 76px;
+    padding: 16px 7%;
+    display: flex;
+    align-items: center;
+    background: #fff;
+    box-shadow: 0 2px 14px #0000000b;
+}
+
+/* BloodCare Logo */
+.logo {
+    text-decoration: none;
+    font-size: 27px;
+    font-weight: 800;
+    color: var(--ink);
+    transition: 0.3s ease;
+}
+
+.logo span {
+    color: var(--red);
+}
+
+.logo:hover {
+    color: var(--red);
+}
+
+/* Main Form Wrapper */
+.form-wrap {
+    padding: 45px 18px 65px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+}
+
+/* Login Card */
+.form-card {
+    background: #fff;
+    width: min(100%, 590px);
+    padding: 35px 40px;
+    border-radius: 14px;
+    box-shadow: 0 12px 40px #6e1d1d12;
+}
+
+.login-card {
+    max-width: 480px;
+    width: 100%;
+}
+
+/* Heading */
+.eyebrow {
+    color: var(--red);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.form-card h1 {
+    margin: 5px 0;
+    font-size: 32px;
+    color: var(--ink);
+}
+
+/* Description */
+.muted {
+    color: var(--muted);
+    margin-top: 0;
+    margin-bottom: 25px;
+    font-size: 15px;
+}
+
+/* Form */
+.form-card form {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Labels */
+.form-card label {
+    font-size: 14px;
+    font-weight: 700;
+    margin: 13px 0 6px;
+    color: var(--ink);
+}
+
+/* Input Fields */
+.form-card input,
+.form-card select,
+.form-card textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    font: inherit;
+    background: #fff;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+/* Input Focus */
+.form-card input:focus,
+.form-card select:focus,
+.form-card textarea:focus {
+    border-color: var(--red);
+    box-shadow: 0 0 5px #c6282840;
+}
+
+/* Login Button */
+.button {
+    display: inline-block;
+    border: none;
+    border-radius: 7px;
+    background: var(--red);
+    color: #fff;
+    text-decoration: none;
+    padding: 13px 22px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.button:hover {
+    background: var(--red-dark);
+    transform: translateY(-2px);
+}
+
+/* Full Width Button */
+.full-width {
+    width: 100%;
+    margin-top: 25px;
+}
+
+/* Form Footer Links */
+.form-foot {
+    text-align: center;
+    color: var(--muted);
+    font-size: 14px;
+    margin: 22px 0 0;
+}
+
+.form-foot a {
+    color: var(--red);
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.form-foot a:hover {
+    color: var(--red-dark);
+    text-decoration: underline;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #262626;
+    color: #ddd;
+    font-size: 13px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+
+    .site-header {
+        padding: 15px 5%;
+    }
+
+    .logo {
+        font-size: 25px;
+    }
+
+    .form-wrap {
+        padding: 35px 15px;
+    }
+
+    .form-card {
+        padding: 28px 22px;
+    }
+
+    .form-card h1 {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 350px) {
+
+    .form-card {
+        padding: 22px 16px;
+    }
+
+    .form-card h1 {
+        font-size: 25px;
+    }
+}

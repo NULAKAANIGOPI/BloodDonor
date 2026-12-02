@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login | BloodCare</title>
+    <link rel="stylesheet" href="css/admin_login.css"> 
+</head>
+
+<body>
+
+    <header class="site-header">
+        <a class="logo" href="index.html">Blood<span>Care</span></a>
+    </header>
+
+    <main>
+        <div class="admin-login">
+
+            <h2>Admin Login</h2>
+
+            <form action="http://localhost:8080/com.Blood_Donar/AdminLoginServlet" method="post">
+
+                <label>Email Address</label>
+                <input type="email"
+                       name="email"
+                       placeholder="Enter admin email"
+                       required>
+
+                <label>Password</label>
+                <input type="password"
+                       name="password"
+                       placeholder="Enter admin password"
+                       required>
+
+                <button type="submit">Login as Admin</button>
+
+            </form>
+
+            <div class="back-home">
+                <a href="home.html">Back to Home</a>
+            </div>
+
+        </div>
+    </main>
+
+</body>
+</html>

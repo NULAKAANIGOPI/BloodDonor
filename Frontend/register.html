@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Donor Registration | BloodCare</title>
+
+  <link rel="stylesheet" href="css/register.css">
+  <script src="js/validation.js" defer></script>
+</head>
+
+<body class="form-page">
+
+  <header class="site-header">
+
+    <a class="logo" href="index.html">
+      Blood<span>Care</span>
+    </a>
+
+  </header>
+
+  <main class="form-wrap">
+
+    <section class="form-card">
+
+      <p class="eyebrow">JOIN OUR COMMUNITY</p>
+
+      <h1>Donor Registration</h1>
+
+      <p class="muted">
+        Enter your details to register as a blood donor.
+      </p>
+
+      <form action="http://localhost:8080/com.Blood_Donar/RegisterServlet" method="post"
+        onsubmit="return validateRegistration()">
+
+        <label for="name">Full name</label>
+        <input id="name" name="name" type="text" required maxlength="80">
+
+        <label for="email">Email address</label>
+        <input id="email" name="email" type="email" required>
+
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" required minlength="6">
+
+        <label for="phone">Phone number</label>
+        <input id="phone" name="phone" type="tel" pattern="[0-9]{10}" maxlength="10" required>
+
+        <div class="two-columns">
+
+          <div>
+            <label for="age">Age</label>
+            <input id="age" name="age" type="number" min="18" max="65" required>
+          </div>
+
+          <div>
+            <label for="gender">Gender</label>
+
+            <select id="gender" name="gender" required>
+
+              <option value="">Select</option>
+              <option value="Male">Male</option>
+              <option value="Female">Female</option>
+              <option value="Other">Other</option>
+
+            </select>
+          </div>
+
+        </div>
+
+        <label for="bloodGroup">Blood group</label>
+
+        <select id="bloodGroup" name="bloodGroup" required>
+
+          <option value="">Select blood group</option>
+          <option value="A+">A+</option>
+          <option value="A-">A-</option>
+          <option value="B+">B+</option>
+          <option value="B-">B-</option>
+          <option value="AB+">AB+</option>
+          <option value="AB-">AB-</option>
+          <option value="O+">O+</option>
+          <option value="O-">O-</option>
+
+        </select>
+
+        <label for="city">City</label>
+
+        <input id="city" name="city" type="text" required>
+
+        <label for="address">Address</label>
+
+        <textarea id="address" name="address" rows="3" required></textarea>
+
+        <button class="button full-width" type="submit">
+          Create Donor Account
+        </button>
+
+      </form>
+
+      <p class="form-foot">Already registered?<a href="index.html">Login here</a>
+      </p>
+
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 BloodCare</p>
+  </footer>
+
+</body>
+
+</html>

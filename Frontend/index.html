@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Donor Login | BloodCare</title>
+  <link rel="stylesheet" href="css/index.css">
+</head>
+
+<body class="form-page">
+  <header class="site-header"><a class="logo" href="home.html">Blood<span>Care</span></a></header>
+  <main class="form-wrap">
+    <section class="form-card login-card">
+      <p class="eyebrow">WELCOME BACK</p>
+      <h1>Donor Login</h1>
+      <p class="muted">Sign in to manage your donor profile.</p>
+      <form action="http://localhost:8080/com.Blood_Donar/LoginServlet" method="post">
+        <label for="email">Email address</label><input id="email" name="email" type="email" required>
+        <label for="password">Password</label><input id="password" name="password" type="password" required>
+        <button class="button full-width" type="submit">Login</button>
+      </form>
+      <p class="form-foot">New donor? <a href="register.html">Create an account</a></p>
+      <p class="form-foot"><a href="admin-login.html">Login as Admin</a></p>
+    </section>
+  </main>
+  <footer>
+    <p>© 2026 BloodCare</p>
+  </footer>
+</body>
+
+</html>

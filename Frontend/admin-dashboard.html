@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - BloodCare</title>
+    <link rel="stylesheet" href="css/admin-dashboard.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>BloodCare Admin Dashboard</h1>
+        <a href="admin-login.html">Logout</a>
+    </header>
+
+    <main>
+        <h2>Welcome, Administrator!</h2>
+        <p>Manage blood donor information.</p>
+
+        <div class="dashboard-container">
+
+            <div class="card">
+                <h3>View Donors</h3>
+                <p>View all registered blood donors.</p>
+                <a href="http://localhost:8080/com.Blood_Donar/GetDonorServlet">
+                    View All Donors
+                </a>
+            </div>
+
+            <div class="card">
+                <h3>Search Donors</h3>
+                <p>Search donors by blood group and city.</p>
+                <a href="search-donors.html">Search Donors</a>
+            </div>
+
+            <div class="card">
+                <h3>Home</h3>
+                <p>Return to the main website.</p>
+                <a href="home.html">Go Home</a>
+            </div>
+
+        </div>
+    </main>
+
+</body>
+
+</html>
